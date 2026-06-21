@@ -124,9 +124,17 @@ that's a signal the rules need a new line.
 
 ### 4. Propose — don't decide
 
-Sort by score, descending. Present the **Top 5 plus 3 runner-ups** as a table:
+Sort by score, descending. Present the **top picks plus a few runner-ups** as a
+table:
 
 | # | Score | Company | Headline | Why it matters | Angle |
+
+Aim for five, but **don't pad to a number**. Five is the default because a busy
+person can hold five things — not because every week produces five that matter.
+If only two announcements genuinely cleared the bar, propose two and say the week
+was quiet; if a flood of high-relevance news breaks, surface more. A diluted list
+is the fastest way to train the reader to stop trusting the digest — which is the
+opposite of the point.
 
 Then ask the human to approve as-is, or swap in any runner-up. Keep it short —
 approval should take under two minutes. That speed *is* the product: it turns an
@@ -154,7 +162,7 @@ ALWAYS use this structure:
 ```markdown
 # Competitor News — Week of <date>
 
-*Tracked <N> companies · <M> announcements · Top 5 selected*
+*Tracked <N> companies · <M> announcements · <K> selected*
 
 ## 1. <Company> — <Headline>
 **Why it matters:** <one line>
