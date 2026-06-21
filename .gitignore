@@ -1,0 +1,13 @@
+# Weekly digests and ingest artifacts are local, not part of the skill.
+output/
+# But keep the directory so the skill has somewhere to write.
+!output/.gitkeep
+/.claude/
+/evals/
+
+# Your live config + scoring brain are personal data — never published.
+# The repo ships *.example templates; onboarding creates these on first run.
+config/profile.md
+config/companies.json
+reference/relevance-rules.md
+reference/past-picks.md

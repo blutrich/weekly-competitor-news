@@ -1,0 +1,8 @@
+{
+  "_comment": "Template the skill copies to config/companies.json on first run. Each entry: name; tier (direct/adjacent/platform, defined in config/profile.md); rss (a feed URL — leave null to ingest via search); blog; x (handle without @); search (the query used when there's no rss feed). See examples/example-watchlist.companies.json for a realistic filled-in list.",
+  "companies": [
+    { "name": "Example Competitor A", "tier": "direct",   "rss": null, "blog": "https://example.com/blog",     "x": "exampleA", "search": "Example Competitor A product announcement OR launch OR release" },
+    { "name": "Example Competitor B", "tier": "adjacent", "rss": null, "blog": "https://exampleb.com/news",    "x": "exampleB", "search": "Example Competitor B announcement OR feature" },
+    { "name": "Example Platform C",   "tier": "platform", "rss": null, "blog": "https://examplec.com/updates", "x": "exampleC", "search": "Example Platform C AI announcement OR release" }
+  ]
+}
